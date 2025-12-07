@@ -6,17 +6,14 @@
     xmlns:local="clr-namespace:MAUI"
     xmlns:pages="clr-namespace:MAUI.Pages"
     Title="MAUI">
-
+    
+    <ShellContent
+       ContentTemplate="{DataTemplate pages:LoginPage}"
+       Route="LoginPage" />
+    
     <ShellContent
      Title="Home"
      ContentTemplate="{DataTemplate local:MainPage}"
      Route="MainPage" />
-    <ShellContent
-        Title="Login"
-       ContentTemplate=""
-        <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate pages:LoginPage}"
-        Route="MainPage" />
-
+ 
 </Shell>
